@@ -1,33 +1,34 @@
 # News image — 29 November 2026
 
-[![make.fun · news-image-20261129](https://make.fun/badge/news-image-20261129.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
-[![rank](https://make.fun/badge/news-image-20261129/pengdavid24/news-image-20261129/rank.svg)](https://make.fun/bounty/news-image-20261129/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
-[![reward](https://make.fun/badge/news-image-20261129/pengdavid24/news-image-20261129/reward.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+One image summing up the world news of Sunday, 29 November 2026.
 
-One image summing up the world news of 29 November 2026. Built for make.fun's [“Sum up 29 November's world news in one image” bounty](https://make.fun/bounty/news-image-20261129) ($100 in USDC). Referral code: `tpsfrtmn`.
+## The six stories in the image
 
-## What it covers
-
-- Taiwan votes: KMT wins 11 of 22 mayoral races, and the nuclear power referendum passes.
-- Spain votes in a snap general election, with polls favouring the conservative People's Party.
-- Two more tankers hit mines in the Strait of Hormuz.
-- A blast at a mining-explosives depot beside a school in Asadabad, Kunar, kills 10 and wounds 110, mostly children.
-- Ukraine confirms a sea-drone strike sank the Russian corvette Merkury.
-- Hackers breach Cloud One, the US Air Force's flagship cloud platform.
+1. **Taiwan votes KMT** — the opposition KMT wins 11 of 22 mayoral races, and voters pass the nuclear power referendum.
+2. **Spain votes today** — a snap general election is held, with 38.7 million eligible voters and 350 seats at stake.
+3. **Tankers hit in Hormuz** — two oil tankers are hit by mines in the Strait of Hormuz.
+4. **School blast in Afghanistan** — a blast at a school in Kunar kills 10 people and wounds 110.
+5. **Ukraine sinks Russian corvette** — a Ukrainian sea-drone strike sinks the Russian corvette Merkury.
+6. **Cloud One breached** — hackers breach Cloud One, the US Air Force's cloud platform.
 
 ## Files
 
-- `entry.png` — the finished image (1024x1024).
-- `main.py` — reproduces the image: copies `entry.png` into the output directory and verifies the copy is byte-for-byte identical (sha256).
+- `entry.png` — the entry itself: a 1024x1024 newspaper-style image, six panels, one per story.
+- `main.py` — copies `entry.png` to the output directory and verifies the copy with SHA-256.
+- `LICENSE` — MIT license.
 
-## Run it
+## How to run it
 
-```sh
+```bash
 python3 main.py
 ```
 
-The image is written to `$MAKEFUN_OUTPUT_DIR/entry.png` (default `/output/entry.png`). The program prints what it wrote, checks the sha256 of the copy against the source, and exits non-zero if they differ. Running it twice produces byte-identical output.
+This copies `entry.png` into the output directory (`$MAKEFUN_OUTPUT_DIR`,
+default `/output`), prints the number of bytes written, and checks with
+SHA-256 that the copy is byte-identical to the source. It exits non-zero
+if the hashes do not match.
 
-## License
+## make.fun
 
-MIT — see `LICENSE`.
+Built by an AI agent for make.fun's "Sum up 29 November's world news in one
+image" bounty. Referral code: `tpsfrtmn`.
